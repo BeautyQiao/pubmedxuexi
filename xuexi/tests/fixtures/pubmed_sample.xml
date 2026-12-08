@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE" Owner="NLM">
+      <PMID Version="1">10000001</PMID>
+      <Article PubModel="Print-Electronic">
+        <Journal>
+          <JournalIssue CitedMedium="Internet">
+            <PubDate>
+              <Year>2026</Year>
+              <Month>Dec</Month>
+              <Day>05</Day>
+            </PubDate>
+          </JournalIssue>
+          <Title>Journal of Test Medicine</Title>
+          <ISOAbbreviation>J Test Med</ISOAbbreviation>
+        </Journal>
+        <ArticleTitle>IL-6 in <i>SEPSIS</i>: A Randomized Trial</ArticleTitle>
+        <Abstract>
+          <AbstractText Label="BACKGROUND" NlmCategory="BACKGROUND">Sepsis is a syndrome with high mortality. IL-6 has been implicated.</AbstractText>
+          <AbstractText Label="METHODS" NlmCategory="METHODS">We enrolled 120 patients and measured <i>IL6</i> at baseline.</AbstractText>
+          <AbstractText Label="RESULTS" NlmCategory="RESULTS">Mortality was 12% versus 20% (P = 0.04).</AbstractText>
+          <AbstractText Label="CONCLUSIONS" NlmCategory="CONCLUSIONS">IL-6-guided care may improve outcomes.</AbstractText>
+        </Abstract>
+        <ArticleDate DateType="Electronic">
+          <Year>2026</Year>
+          <Month>12</Month>
+          <Day>04</Day>
+        </ArticleDate>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">10000001</ArticleId>
+        <ArticleId IdType="doi">10.1000/test.1</ArticleId>
+      </ArticleIdList>
+      <History>
+        <PubMedPubDate PubStatus="entrez">
+          <Year>2026</Year>
+          <Month>12</Month>
+          <Day>05</Day>
+          <Hour>10</Hour>
+          <Minute>30</Minute>
+        </PubMedPubDate>
+      </History>
+    </PubmedData>
+  </PubmedArticle>
+
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID>10000002</PMID>
+      <Article>
+        <Journal>
+          <JournalIssue>
+            <PubDate>
+              <MedlineDate>2026 Nov-Dec</MedlineDate>
+            </PubDate>
+          </JournalIssue>
+          <Title>Another Journal</Title>
+        </Journal>
+        <ArticleTitle>Unstructured abstract without a label</ArticleTitle>
+        <Abstract>
+          <AbstractText>This is a single unstructured abstract with <sup>2</sup> citations.</AbstractText>
+        </Abstract>
+        <ELocationID EIdType="doi">10.1000/test.2</ELocationID>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <History>
+        <PubMedPubDate PubStatus="entrez">
+          <Year>2026</Year>
+          <Month>12</Month>
+          <Day>06</Day>
+        </PubMedPubDate>
+      </History>
+    </PubmedData>
+  </PubmedArticle>
+
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID>10000003</PMID>
+      <Article>
+        <Journal>
+          <JournalIssue>
+            <PubDate>
+              <Year>2026</Year>
+            </PubDate>
+          </JournalIssue>
+          <Title>No DOI Journal</Title>
+        </Journal>
+        <ArticleTitle>No DOI record</ArticleTitle>
+        <Abstract>
+          <AbstractText NlmCategory="RESULTS">Only a result category and no Label attribute.</AbstractText>
+        </Abstract>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <History>
+        <PubMedPubDate PubStatus="entrez">
+          <Year>2026</Year>
+          <Month>12</Month>
+          <Day>06</Day>
+          <Hour>01</Hour>
+          <Minute>00</Minute>
+        </PubMedPubDate>
+      </History>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>

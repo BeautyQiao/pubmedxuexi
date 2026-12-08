@@ -1,0 +1,268 @@
+# 本地期刊库（示例，已核对中国/国际常用生物医学期刊的 ISSN）
+#
+# 使用方法：
+#   1. 把要抓取的期刊改成 enabled: true；不需要的改成 false。
+#   2. priority 越小越优先；round_robin 按 (priority, 刊名) 排序。
+#      若启用的期刊多于每日 5 篇，优先取 priority 数值小的期刊。
+#   3. print_issn / electronic_issn 都可查 https://portal.issn.org/ 或
+#      NLM Catalog（https://www.ncbi.nlm.nih.gov/nlmcatalog/）。
+#   4. 本项目只用 ISSN 检索，不读取、不计算影响因子。
+#
+# 默认只勾选 5 本跨领域的旗舰刊，保证每天 5 篇来自不同方向。
+# 其余 40 本已预置，按需打开即可。
+
+groups:
+  - name: 综合医学与顶刊
+    journals:
+      - name: "The New England Journal of Medicine"
+        print_issn: "0028-4793"
+        electronic_issn: "1533-4406"
+        enabled: true
+        priority: 1
+      - name: "The Lancet"
+        print_issn: "0140-6736"
+        electronic_issn: "1474-547X"
+        enabled: false
+        priority: 6
+      - name: "JAMA"
+        print_issn: "0098-7484"
+        electronic_issn: "1538-3598"
+        enabled: false
+        priority: 7
+      - name: "BMJ"
+        print_issn: "0959-8138"
+        electronic_issn: "1756-1833"
+        enabled: false
+        priority: 8
+      - name: "Annals of Internal Medicine"
+        print_issn: "0003-4819"
+        electronic_issn: "1539-3704"
+        enabled: false
+        priority: 9
+
+  - name: 肿瘤学
+    journals:
+      - name: "Cancer Cell"
+        print_issn: "1535-6108"
+        electronic_issn: "1878-3686"
+        enabled: true
+        priority: 2
+      - name: "Cancer Discovery"
+        print_issn: "2159-8274"
+        electronic_issn: "2159-8290"
+        enabled: false
+        priority: 10
+      - name: "Journal of Clinical Oncology"
+        print_issn: "0732-183X"
+        electronic_issn: "1527-7755"
+        enabled: false
+        priority: 11
+      - name: "JAMA Oncology"
+        print_issn: "2374-2437"
+        electronic_issn: "2374-2445"
+        enabled: false
+        priority: 12
+      - name: "The Lancet Oncology"
+        print_issn: "1470-2045"
+        electronic_issn: "1474-5488"
+        enabled: false
+        priority: 13
+
+  - name: 心血管
+    journals:
+      - name: "Circulation"
+        print_issn: "0009-7322"
+        electronic_issn: "1524-4539"
+        enabled: true
+        priority: 3
+      - name: "Journal of the American College of Cardiology"
+        print_issn: "0735-1097"
+        electronic_issn: "1558-3597"
+        enabled: false
+        priority: 14
+      - name: "European Heart Journal"
+        print_issn: "0195-668X"
+        electronic_issn: "1522-9645"
+        enabled: false
+        priority: 15
+      - name: "JAMA Cardiology"
+        print_issn: "2380-6583"
+        electronic_issn: "2380-6591"
+        enabled: false
+        priority: 16
+      - name: "Nature Reviews Cardiology"
+        print_issn: "1759-5002"
+        electronic_issn: "1759-5010"
+        enabled: false
+        priority: 17
+
+  - name: 感染病
+    journals:
+      - name: "The Lancet Infectious Diseases"
+        print_issn: "1473-3099"
+        electronic_issn: "1474-4457"
+        enabled: true
+        priority: 4
+      - name: "Clinical Infectious Diseases"
+        print_issn: "1058-4838"
+        electronic_issn: "1537-6591"
+        enabled: false
+        priority: 18
+      - name: "Emerging Infectious Diseases"
+        print_issn: "1080-6040"
+        electronic_issn: "1080-6059"
+        enabled: false
+        priority: 19
+      - name: "The Lancet HIV"
+        print_issn: "2405-4704"
+        electronic_issn: "2352-3018"
+        enabled: false
+        priority: 20
+
+  - name: 呼吸与危重症
+    journals:
+      - name: "American Journal of Respiratory and Critical Care Medicine"
+        print_issn: "1073-449X"
+        electronic_issn: "1535-4970"
+        enabled: true
+        priority: 5
+      - name: "European Respiratory Journal"
+        print_issn: "0903-1936"
+        electronic_issn: "1399-3003"
+        enabled: false
+        priority: 21
+      - name: "Chest"
+        print_issn: "0012-3692"
+        electronic_issn: "1931-3543"
+        enabled: false
+        priority: 22
+      - name: "Intensive Care Medicine"
+        print_issn: "0342-4642"
+        electronic_issn: "1432-1238"
+        enabled: false
+        priority: 23
+
+  - name: 内分泌与代谢
+    journals:
+      - name: "Diabetes Care"
+        print_issn: "0149-5992"
+        electronic_issn: "1935-5548"
+        enabled: false
+        priority: 24
+      - name: "Diabetes"
+        print_issn: "0012-1797"
+        electronic_issn: "1939-327X"
+        enabled: false
+        priority: 25
+      - name: "The Lancet Diabetes & Endocrinology"
+        print_issn: "2213-8587"
+        electronic_issn: "2213-8595"
+        enabled: false
+        priority: 26
+      - name: "The Journal of Clinical Endocrinology & Metabolism"
+        print_issn: "0021-972X"
+        electronic_issn: "1945-7197"
+        enabled: false
+        priority: 27
+
+  - name: 消化与肝病
+    journals:
+      - name: "Gut"
+        print_issn: "0017-5749"
+        electronic_issn: "1468-3288"
+        enabled: false
+        priority: 28
+      - name: "Gastroenterology"
+        print_issn: "0016-5085"
+        electronic_issn: "1528-0012"
+        enabled: false
+        priority: 29
+      - name: "Hepatology"
+        print_issn: "0270-9139"
+        electronic_issn: "1527-3350"
+        enabled: false
+        priority: 30
+      - name: "Journal of Hepatology"
+        print_issn: "0168-8278"
+        electronic_issn: "1600-0641"
+        enabled: false
+        priority: 31
+
+  - name: 肾脏与血液
+    journals:
+      - name: "Kidney International"
+        print_issn: "0085-2538"
+        electronic_issn: "1523-1755"
+        enabled: false
+        priority: 32
+      - name: "Journal of the American Society of Nephrology"
+        print_issn: "1046-6673"
+        electronic_issn: "1533-3450"
+        enabled: false
+        priority: 33
+      - name: "Blood"
+        print_issn: "0006-4971"
+        electronic_issn: "1528-0020"
+        enabled: false
+        priority: 34
+      - name: "Blood Advances"
+        print_issn: "2473-9529"
+        electronic_issn: "2473-9537"
+        enabled: false
+        priority: 35
+
+  - name: 神经与精神
+    journals:
+      - name: "Neurology"
+        print_issn: "0028-3878"
+        electronic_issn: "1526-632X"
+        enabled: false
+        priority: 36
+      - name: "The Lancet Neurology"
+        print_issn: "1474-4422"
+        electronic_issn: "1474-4465"
+        enabled: false
+        priority: 37
+      - name: "Brain"
+        print_issn: "0006-8950"
+        electronic_issn: "1460-2156"
+        enabled: false
+        priority: 38
+      - name: "Molecular Psychiatry"
+        print_issn: "1359-4184"
+        electronic_issn: "1476-5578"
+        enabled: false
+        priority: 39
+      - name: "The Lancet Psychiatry"
+        print_issn: "2215-0366"
+        electronic_issn: "2215-0374"
+        enabled: false
+        priority: 40
+
+  - name: 儿科、妇产与外科
+    journals:
+      - name: "Pediatrics"
+        print_issn: "0031-4005"
+        electronic_issn: "1098-4275"
+        enabled: false
+        priority: 41
+      - name: "JAMA Pediatrics"
+        print_issn: "2168-6203"
+        electronic_issn: "2168-6211"
+        enabled: false
+        priority: 42
+      - name: "The Lancet Child & Adolescent Health"
+        print_issn: "2352-4642"
+        electronic_issn: "2352-4650"
+        enabled: false
+        priority: 43
+      - name: "Annals of Surgery"
+        print_issn: "0003-4932"
+        electronic_issn: "1528-1140"
+        enabled: false
+        priority: 44
+      - name: "Obstetrics & Gynecology"
+        print_issn: "0029-7844"
+        electronic_issn: "1873-233X"
+        enabled: false
+        priority: 45

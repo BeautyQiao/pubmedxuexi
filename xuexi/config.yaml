@@ -1,0 +1,50 @@
+# PubMed 每日精选摘要 Telegram 推送
+# 所有密钥都不写在这里：使用环境变量 / GitHub Secrets。
+# 首次使用请先阅读 README.md，尤其是 ncbi.email 必须改成真实邮箱。
+
+timezone: Asia/Shanghai
+
+# 每天最多推送几篇；需求默认 5。
+max_articles: 5
+
+# 正常开启时先查最近 48 小时；不足 5 篇时放宽到 7 天。
+# 重新开启（PUSH_ENABLED 由 false 变 true）时，下限会强制为
+# Asia/Shanghai 当天 00:00，绝不补发关闭期间的文章。
+initial_window_hours: 48
+max_window_days: 7
+
+ncbi:
+  base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+  tool: "pubmed-daily-digest"
+  # 必填：这是占位符，脚本会拒绝启动。请换成你的真实邮箱。
+  email: "replace-with-your-email@example.com"
+  # 每个期刊每轮最多取多少个 PMID；只用于选题，不会全量下载。
+  retmax_per_journal: 20
+  # 有 NCBI_API_KEY 时官方上限为 10 次/秒；0.12 秒间隔约 8.3 次/秒。
+  min_interval_seconds: 0.12
+  timeout_seconds: 30
+  # 首次之外的额外重试次数；4 表示最多请求 5 次。
+  max_retries: 4
+
+llm:
+  # OpenAI 兼容接口；实际请求地址为 {base_url}/chat/completions。
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-chat"
+  temperature: 0.2
+  max_tokens: 3000
+  timeout_seconds: 90
+  # 单篇文章翻译的额外重试次数（超时、429、JSON 不合法等）。
+  max_retries: 2
+
+telegram:
+  base_url: "https://api.telegram.org"
+  # Telegram 硬上限 4096；代码会先截断并保留原文链接。
+  max_message_chars: 4096
+  # 发送失败后的额外重试次数；2 表示最多发送 3 次。
+  max_retries: 2
+  disable_web_page_preview: true
+
+paths:
+  journals: journals.yaml
+  sent_state: state/sent.json
+  last_run_state: state/last_run.json
